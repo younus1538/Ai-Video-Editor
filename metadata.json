@@ -1,0 +1,5 @@
+{
+  "name": "Admin Control Hub",
+  "description": "A centralized dashboard to manage and control application settings directly from the UI using Firebase.",
+  "requestFramePermissions": []
+}
